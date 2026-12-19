@@ -1,5 +1,9 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/mojolearn/mojolearn.r-universe.dev
 	branch = HEAD
+[submodule "mojolearn"]
+	path = mojolearn
+	url = https://github.com/mojolearn/mojolearn
+	branch = release/0.9.1-records
+	subdir = r/mojolearn
